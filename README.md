@@ -2,9 +2,7 @@
 
 # Spring Boot Cognitive Skills Assessment
 
-**Name:** Meherun Nesa Mila 
-**ID:** IT24002 
-**Department of ICT, MBSTU**
+**Name:** Meherun Nesa Mila    **ID:** IT24002   **Department of ICT, MBSTU**
 
 ---
 
